@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize o domínio completo abaixo quando o portal estiver publicado no GitHub Pages.
+Sitemap: /GFOF-Ultimate-Android-Site/sitemap.xml
